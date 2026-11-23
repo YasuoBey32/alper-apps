@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 14,
-  "versionName": "4.2.2",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.2.2/AlperAI_v4_2_2.apk",
+  "versionCode": 15,
+  "versionName": "4.2.3",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.2.3/AlperAI_v4_2_3.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Selamlar anında cevaplanır; sunucu yanıt vermezse cevap telefondan gelir. Yeni logo."
+  "notes": "Cevaplar en geç ~5 saniyede; sunucu yavaşsa telefondan. Yeni logo."
 }

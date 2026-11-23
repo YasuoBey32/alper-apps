@@ -6,7 +6,7 @@ Yusuf Alper'in geliştirdiği uygulamaların indirme ve güncelleme deposu.
 
 Sıfırdan geliştirilmiş Türkçe yapay zekâ sohbet uygulaması. Kendi tokenizer'ı, kendi dil modeli ve kendi Vikipedi arama dizini ile çalışır; üçüncü taraf yapay zekâ modeli veya AI API'si kullanmaz.
 
-- 🤖 **Android:** [AlperAI_v4_2_2.apk indir](https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.2.2/AlperAI_v4_2_2.apk)
+- 🤖 **Android:** [AlperAI_v4_2_3.apk indir](https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.2.3/AlperAI_v4_2_3.apk)
 - 🍎 **iPhone / iPad:** [yusufalper.com.tr/alper-ai](https://yusufalper.com.tr/alper-ai) adresini Safari'de aç → Paylaş → **Ana Ekrana Ekle**
 - 🌐 **Web:** [yusufalper.com.tr/alper-ai](https://yusufalper.com.tr/alper-ai)
 

@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 12,
-  "versionName": "4.2",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.2/AlperAI_v4_2.apk",
+  "versionCode": 13,
+  "versionName": "4.2.1",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.2.1/AlperAI_v4_2_1.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Canlı Vikipedi cevapları, yazım hatası düzeltme (bca → BCAA, creatine → kreatin), otomatik güncelleme."
+  "notes": "Yeni logo, sunucu çökmesi düzeltildi, ilk cevap daha hızlı."
 }

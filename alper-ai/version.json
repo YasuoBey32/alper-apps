@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 17,
-  "versionName": "4.6",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.6/AlperAI_v4_6.apk",
+  "versionCode": 18,
+  "versionName": "4.7",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.7/AlperAI_v4_7.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Yeni 36M Alper Çekirdek modeli artık telefonun içinde. Kaynak bulunamayınca telefon kendi cevaplar."
+  "notes": "Telefon artık Google'da arıyor: cevap kutusu, hava durumu, döviz ve bilgi paneli doğrudan geliyor."
 }

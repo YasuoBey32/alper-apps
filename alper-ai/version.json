@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 18,
-  "versionName": "4.7",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.7/AlperAI_v4_7.apk",
+  "versionCode": 19,
+  "versionName": "4.8",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.8/AlperAI_v4_8.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Telefon artık Google'da arıyor: cevap kutusu, hava durumu, döviz ve bilgi paneli doğrudan geliyor."
+  "notes": "Sorular artık yanlışlıkla çevrimdışına düşmüyor; küçük model bilgi uydurmuyor; Google araması hızlandı."
 }

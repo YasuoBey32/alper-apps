@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 16,
-  "versionName": "4.5",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.5/AlperAI_v4_5.apk",
+  "versionCode": 17,
+  "versionName": "4.6",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.6/AlperAI_v4_6.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Türk bayraklı yeni logo, dalgalanan bayrak, menüde Geliştirici: Yusuf Alper."
+  "notes": "Yeni 36M Alper Çekirdek modeli artık telefonun içinde. Kaynak bulunamayınca telefon kendi cevaplar."
 }

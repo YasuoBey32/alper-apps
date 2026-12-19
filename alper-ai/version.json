@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 19,
-  "versionName": "4.8",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.8/AlperAI_v4_8.apk",
+  "versionCode": 20,
+  "versionName": "4.9",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.9/AlperAI_v4_9.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Sorular artık yanlışlıkla çevrimdışına düşmüyor; küçük model bilgi uydurmuyor; Google araması hızlandı."
+  "notes": "Telefondaki Alper Çekirdek artık tüm işlemci çekirdeklerini kullanan yerel motorla çalışıyor; yaklaşık 3 kat daha hızlı."
 }

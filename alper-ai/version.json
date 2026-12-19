@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 20,
-  "versionName": "4.9",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v4.9/AlperAI_v4_9.apk",
+  "versionCode": 21,
+  "versionName": "5.0",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.0/AlperAI_v5_0.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Telefondaki Alper Çekirdek artık tüm işlemci çekirdeklerini kullanan yerel motorla çalışıyor; yaklaşık 3 kat daha hızlı."
+  "notes": "Alper Çekirdek büyüdü: 36M yerine 91M parametreli kendi modelimiz. Daha doğru cevaplar (ör. suyun kaynama noktası, il sayısı)."
 }

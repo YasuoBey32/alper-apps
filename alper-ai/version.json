@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 22,
-  "versionName": "5.1",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.1/AlperAI_v5_1.apk",
-  "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Alper Çekirdek 150M: telefondaki model 160M parametreye büyüdü, testte daha çok doğru cevap."
+  "versionCode": 23,
+  "versionName": "5.2",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.2/AlperAI_v5_2.apk",
+  "pageUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.2/AlperAI_v5_2.apk",
+  "notes": "Yazım düzeltici: bozuk yazılan kelimeleri (selamm, nasilsin, baikrnti) anlıyor."
 }

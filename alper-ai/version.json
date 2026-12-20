@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 21,
-  "versionName": "5.0",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.0/AlperAI_v5_0.apk",
+  "versionCode": 22,
+  "versionName": "5.1",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.1/AlperAI_v5_1.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Alper Çekirdek büyüdü: 36M yerine 91M parametreli kendi modelimiz. Daha doğru cevaplar (ör. suyun kaynama noktası, il sayısı)."
+  "notes": "Alper Çekirdek 150M: telefondaki model 160M parametreye büyüdü, testte daha çok doğru cevap."
 }

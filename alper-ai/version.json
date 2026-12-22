@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 23,
-  "versionName": "5.2",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.2/AlperAI_v5_2.apk",
+  "versionCode": 24,
+  "versionName": "5.3",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.3/AlperAI_v5_3.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Yazım düzeltici: bozuk yazılan kelimeleri (selamm, nasilsin, baikrnti) anlıyor."
+  "notes": "Yeni eğitilmiş çekirdek model: Atatürk, Mevlana, İstanbul nüfusu gibi sorular düzeldi."
 }

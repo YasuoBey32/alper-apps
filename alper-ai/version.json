@@ -1,8 +1,8 @@
 {
   "app": "com.alper.ai",
-  "versionCode": 24,
-  "versionName": "5.3",
-  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.3/AlperAI_v5_3.apk",
+  "versionCode": 25,
+  "versionName": "5.4",
+  "apkUrl": "https://github.com/YasuoBey32/alper-apps/releases/download/alper-ai-v5.4/AlperAI_v5_4.apk",
   "pageUrl": "https://yusufalper.com.tr/alper-ai",
-  "notes": "Yeni eğitilmiş çekirdek model: Atatürk, Mevlana, İstanbul nüfusu gibi sorular düzeldi."
+  "notes": "Kişisel ve günlük sorulara daha doğal cevaplar veren yeniden eğitilmiş çekirdek model."
 }
